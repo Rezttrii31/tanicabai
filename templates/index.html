@@ -15,9 +15,11 @@
     {% if fotos %}
     <div class="foto-baris" role="group" aria-label="Contoh foto: {{ nama }}">
       {% for url,k in fotos %}
-      <figure>
+        <figure>
         <a href="{{ url }}" target="_blank" rel="noopener"><img src="{{ url }}" alt="Contoh foto gejala: {{ nama }}" loading="lazy"></a>
-        {% if k %}<figcaption>{% if k.halaman %}<a href="{{ k.halaman }}" target="_blank" rel="noopener">{{ k.penulis }}</a>{% else %}{{ k.penulis }}{% endif %} ({{ k.lisensi }})</figcaption>{% endif %}
+        {% if k and k.penulis and 'belum diisi' not in (k.penulis|lower) and 'belum diperiksa' not in (k.lisensi|lower) %}
+        <figcaption>{% if k.halaman %}<a href="{{ k.halaman }}" target="_blank" rel="noopener">{{ k.penulis }}</a>{% else %}{{ k.penulis }}{% endif %}{% if k.lisensi %} ({{ k.lisensi }}){% endif %}</figcaption>
+        {% endif %}
       </figure>
       {% endfor %}
     </div>
