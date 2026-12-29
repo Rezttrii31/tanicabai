@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Riwayat - TaniCabai{% endblock %}
+{% block konten %}
+<h2>Riwayat analisis</h2>
+<p class="kecil">Riwayat disimpan hanya di browser perangkat ini dan tidak dikirim ke server. Riwayat akan hilang bila data browser dihapus.</p>
+<div class="hapus" id="kontrol-hapus" hidden>
+  <label><input type="checkbox" id="konfirmasi-hapus"> Saya ingin menghapus seluruh riwayat di browser ini.</label>
+  <button type="button" class="bahaya" id="hapus-semua" disabled>Hapus semua</button>
+</div>
+<div class="daftar-kartu" id="riwayat-daftar" data-labels='{{ labels|tojson }}'></div>
+<noscript><div class="kosong">Halaman riwayat membutuhkan JavaScript yang aktif pada browser.</div></noscript>
+{% endblock %}

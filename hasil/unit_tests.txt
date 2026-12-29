@@ -1,0 +1,33 @@
+test_ambiguous_result_has_no_specific_treatment_and_can_save (test_app.AppTests.test_ambiguous_result_has_no_specific_treatment_and_can_save) ... ok
+test_clear_result_has_early_advice (test_app.AppTests.test_clear_result_has_early_advice) ... ok
+test_delete_requires_csrf_and_deletes_after_confirmation (test_app.AppTests.test_delete_requires_csrf_and_deletes_after_confirmation) ... ok
+test_delete_without_confirmation_does_not_change_db (test_app.AppTests.test_delete_without_confirmation_does_not_change_db) ... ok
+test_empty_and_all_unknown_do_not_produce_primary (test_app.AppTests.test_empty_and_all_unknown_do_not_produce_primary) ... ok
+test_invalid_unicode_csrf_is_bad_request (test_app.AppTests.test_invalid_unicode_csrf_is_bad_request) ... ok
+test_invalid_values_and_unknown_codes_rejected (test_app.AppTests.test_invalid_values_and_unknown_codes_rejected) ... ok
+test_pages_render (test_app.AppTests.test_pages_render) ... ok
+test_all_weights_have_auditable_sources (test_engine.EngineTests.test_all_weights_have_auditable_sources) ... ok
+test_bacterial_ooze_can_support_bacterial_wilt (test_engine.EngineTests.test_bacterial_ooze_can_support_bacterial_wilt) ... ok
+test_correlated_leaf_shape_only_not_enough_for_virus (test_engine.EngineTests.test_correlated_leaf_shape_only_not_enough_for_virus) ... ok
+test_exact_tie_no_arbitrary_winner_or_treatment (test_engine.EngineTests.test_exact_tie_no_arbitrary_winner_or_treatment) ... ok
+test_explicit_absence_not_reasked (test_engine.EngineTests.test_explicit_absence_not_reasked) ... ok
+test_forward_chaining_reaches_fixed_point_with_reverse_order_and_cycle (test_engine.EngineTests.test_forward_chaining_reaches_fixed_point_with_reverse_order_and_cycle) ... ok
+test_gradual_wilt_with_brown_stem_supports_fusarium (test_engine.EngineTests.test_gradual_wilt_with_brown_stem_supports_fusarium) ... ok
+test_invalid_values_rejected (test_engine.EngineTests.test_invalid_values_rejected) ... ok
+test_manual_cf_and_correlated_symptoms_not_counted_twice (test_engine.EngineTests.test_manual_cf_and_correlated_symptoms_not_counted_twice) ... ok
+test_none_vs_absent_are_separate (test_engine.EngineTests.test_none_vs_absent_are_separate) ... ok
+test_order_invariance (test_engine.EngineTests.test_order_invariance) ... ok
+test_root_rot_is_shared_not_fusarium_only (test_engine.EngineTests.test_root_rot_is_shared_not_fusarium_only) ... ok
+test_single_nonspecific_sign_not_diagnosed (test_engine.EngineTests.test_single_nonspecific_sign_not_diagnosed) ... ok
+test_sudden_wilt_and_brown_stem_without_discriminator_still_ambigu (test_engine.EngineTests.test_sudden_wilt_and_brown_stem_without_discriminator_still_ambigu) ... ok
+test_trace_contains_intermediate_and_candidate (test_engine.EngineTests.test_trace_contains_intermediate_and_candidate) ... ok
+test_two_distinct_strong_patterns_flag_possible_multiple_causes (test_engine.EngineTests.test_two_distinct_strong_patterns_flag_possible_multiple_causes) ... ok
+test_abstention_counted_for_coverage_and_not_as_correct (test_metrics.MetricTests.test_abstention_counted_for_coverage_and_not_as_correct) ... ok
+test_f1_zero_for_present_classes_with_false_negatives_and_false_positives (test_metrics.MetricTests.test_f1_zero_for_present_classes_with_false_negatives_and_false_positives) ... ok
+test_no_predictions_not_invented_precision (test_metrics.MetricTests.test_no_predictions_not_invented_precision) ... ok
+test_expected_behavior_of_additional_scenarios (test_scenarios.ScenarioTests.test_expected_behavior_of_additional_scenarios) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.195s
+
+OK

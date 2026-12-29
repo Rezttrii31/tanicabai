@@ -1,0 +1,243 @@
+{
+ "_catatan": "Kasus uji disusun dari deskripsi gejala di literatur; acuan = penyakit yang dijelaskan sumber. Bukan data lapangan.",
+ "kasus": [
+  {
+   "id": 1,
+   "input": {
+    "G01": 0.8,
+    "G02": 0.6
+   },
+   "acuan": "P01",
+   "dasar": "Bercak buah cokelat-hitam + titik hitam (gejala klasik)"
+  },
+  {
+   "id": 2,
+   "input": {
+    "G01": 1.0,
+    "G02": 0.8,
+    "G03": 0.6
+   },
+   "acuan": "P01",
+   "dasar": "Gejala klasik lengkap hingga buah keriput"
+  },
+  {
+   "id": 3,
+   "input": {
+    "G01": 0.6,
+    "G03": 0.8
+   },
+   "acuan": "P01",
+   "dasar": "Bercak buah dan buah kering/keriput tanpa titik hitam"
+  },
+  {
+   "id": 4,
+   "input": {
+    "G02": 0.8,
+    "G03": 0.6
+   },
+   "acuan": "P01",
+   "dasar": "Titik hitam dan buah keriput"
+  },
+  {
+   "id": 5,
+   "input": {
+    "G01": 0.8,
+    "G02": 0.8,
+    "G10": 0.4
+   },
+   "acuan": "P01",
+   "dasar": "Antraknosa dengan gejala pengganggu (daun gugur)"
+  },
+  {
+   "id": 6,
+   "input": {
+    "G04": 0.6,
+    "G05": 0.8,
+    "G06": 0.6,
+    "G11": 1.0
+   },
+   "acuan": "P02",
+   "dasar": "Layu dari daun bawah, batang cokelat, akar busuk"
+  },
+  {
+   "id": 7,
+   "input": {
+    "G04": 0.8,
+    "G06": 0.8,
+    "G11": 0.8
+   },
+   "acuan": "P02",
+   "dasar": "Daun bawah kuning, batang cokelat, akar busuk"
+  },
+  {
+   "id": 8,
+   "input": {
+    "G05": 0.6,
+    "G11": 0.8
+   },
+   "acuan": "P02",
+   "dasar": "Layu dengan akar membusuk"
+  },
+  {
+   "id": 9,
+   "input": {
+    "G04": 0.8,
+    "G05": 0.8,
+    "G11": 0.6
+   },
+   "acuan": "P02",
+   "dasar": "Daun bawah kuning, layu, akar busuk"
+  },
+  {
+   "id": 10,
+   "input": {
+    "G06": 0.8,
+    "G11": 1.0
+   },
+   "acuan": "P02",
+   "dasar": "Batang dalam cokelat dan akar busuk"
+  },
+  {
+   "id": 11,
+   "input": {
+    "G05": 0.8,
+    "G06": 0.6,
+    "G12": 1.0
+   },
+   "acuan": "P03",
+   "dasar": "Layu, batang cokelat, lendir putih keruh (pembeda)"
+  },
+  {
+   "id": 12,
+   "input": {
+    "G12": 0.8
+   },
+   "acuan": "P03",
+   "dasar": "Hanya lendir putih keruh pada uji rendam batang"
+  },
+  {
+   "id": 13,
+   "input": {
+    "G05": 1.0,
+    "G12": 0.6
+   },
+   "acuan": "P03",
+   "dasar": "Layu mendadak dengan lendir"
+  },
+  {
+   "id": 14,
+   "input": {
+    "G06": 0.8,
+    "G12": 1.0
+   },
+   "acuan": "P03",
+   "dasar": "Batang cokelat dan lendir putih keruh"
+  },
+  {
+   "id": 15,
+   "input": {
+    "G05": 0.6,
+    "G06": 0.8,
+    "G12": 0.8
+   },
+   "acuan": "P03",
+   "dasar": "Layu, batang cokelat, lendir"
+  },
+  {
+   "id": 16,
+   "input": {
+    "G07": 1.0,
+    "G08": 0.8
+   },
+   "acuan": "P04",
+   "dasar": "Daun kuning terang mengecil keriting + kerdil"
+  },
+  {
+   "id": 17,
+   "input": {
+    "G13": 0.8,
+    "G14": 0.8
+   },
+   "acuan": "P04",
+   "dasar": "Tulang daun kuning terang + daun menggulung"
+  },
+  {
+   "id": 18,
+   "input": {
+    "G07": 0.8,
+    "G13": 0.6,
+    "G08": 0.6,
+    "G14": 0.6
+   },
+   "acuan": "P04",
+   "dasar": "Gejala virus kuning lengkap"
+  },
+  {
+   "id": 19,
+   "input": {
+    "G13": 1.0,
+    "G08": 0.6
+   },
+   "acuan": "P04",
+   "dasar": "Tulang daun kuning terang + kerdil"
+  },
+  {
+   "id": 20,
+   "input": {
+    "G07": 0.6,
+    "G14": 0.8
+   },
+   "acuan": "P04",
+   "dasar": "Daun keriting kuning dan menggulung"
+  },
+  {
+   "id": 21,
+   "input": {
+    "G09": 0.8,
+    "G10": 0.6
+   },
+   "acuan": "P05",
+   "dasar": "Bercak bulat pusat pucat + daun gugur"
+  },
+  {
+   "id": 22,
+   "input": {
+    "G09": 1.0,
+    "G04": 0.6
+   },
+   "acuan": "P05",
+   "dasar": "Bercak bulat pusat pucat + daun menguning"
+  },
+  {
+   "id": 23,
+   "input": {
+    "G09": 0.6,
+    "G10": 0.8,
+    "G04": 0.4
+   },
+   "acuan": "P05",
+   "dasar": "Bercak banyak: daun menguning lalu gugur"
+  },
+  {
+   "id": 24,
+   "input": {},
+   "acuan": "-",
+   "dasar": "Tidak ada gejala dipilih"
+  }
+ ],
+ "kasus_sulit": [
+  {
+   "input": {
+    "G05": 0.8,
+    "G06": 0.8
+   },
+   "catatan": "Layu + batang cokelat tanpa lendir/akar busuk: sumber menyebut gejalanya mirip. Sistem tidak dapat membedakan Layu Fusarium dan Layu Bakteri."
+  },
+  {
+   "input": {
+    "G04": 0.8
+   },
+   "catatan": "Hanya daun bawah menguning: tidak spesifik (Fusarium dan Cercospora)."
+  }
+ ]
+}

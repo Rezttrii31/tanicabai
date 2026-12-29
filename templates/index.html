@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block konten %}
+<div class="pengantar">
+  <h2>Apa yang terlihat pada tanaman cabai Anda?</h2>
+  <p>Periksa satu tanaman, lalu pilih seberapa yakin Anda melihat tiap gejala. Pilih "Belum tahu" bila belum diperiksa, dan "Tidak ada" hanya bila sudah diperiksa.</p>
+</div>
+<div class="halaman {{ 'dengan-hasil' if hasil is not none }}">
+<div>
+<form method="post" action="{{ url_for('index', _anchor='hasil') }}">
+  <input type="hidden" name="csrf" value="{{ csrf() }}">
+  <div class="gejala-daftar">
+  {% for kode, nama in kb.gejala.items() %}
+  <div class="gejala">
+    {% set fotos = foto(kode) %}
+    {% if fotos %}
+    <div class="foto-baris" role="group" aria-label="Contoh foto: {{ nama }}">
+      {% for url,k in fotos %}
+      <figure>
+        <a href="{{ url }}" target="_blank" rel="noopener"><img src="{{ url }}" alt="Contoh foto gejala: {{ nama }}" loading="lazy"></a>
+        {% if k %}<figcaption>{% if k.halaman %}<a href="{{ k.halaman }}" target="_blank" rel="noopener">{{ k.penulis }}</a>{% else %}{{ k.penulis }}{% endif %} ({{ k.lisensi }})</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+    {% endif %}
+    <label class="nama-gejala" for="f-{{ kode }}"><small>{{ kode }}</small>{{ nama }}</label>
+    <select id="f-{{ kode }}" name="{{ kode }}">
+      {% for s in kb.skala %}
+      <option value="{{ '' if s.nilai is none else s.nilai }}" {% if dipilih.get(kode) == s.nilai %}selected{% endif %}>{{ s.label }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  {% endfor %}
+  </div>
+  <div class="aksi">
+    <p><b id="jumlah-terisi">0</b> dari {{ kb.gejala|length }} gejala diisi</p>
+    <button type="submit">Analisis gejala</button>
+  </div>
+</form>
+</div>
+{% if hasil is not none %}
+<aside id="hasil" class="hasil-panel" aria-live="polite" tabindex="-1">
+<h2>Hasil analisis</h2>
+<div class="status {{ hasil.status }}">
+  <strong>{{ labels[hasil.status] }}</strong>
+  <p>{{ hasil.alasan }}</p>
+  {% if hasil.selisih_pp is not none %}<p class="kecil">Selisih dua skor tertinggi: {{ "%.2f"|format(hasil.selisih_pp)|replace(".",",") }} poin persentase.</p>{% endif %}
+</div>
+<p class="kecil">CF adalah skor dukungan aturan, bukan peluang penyakit atau tingkat akurasi. Ambang seleksi merupakan kebijakan prototipe, belum dikalibrasi.</p>
+{% for h in hasil.kandidat %}
+<section class="kartu {{ 'utama' if h.kode == hasil.utama else '' }}">
+  <h3>{{ h.nama }}</h3>
+  <div>Skor dukungan CF: <strong>{{ "%.2f"|format(h.persen)|replace(".",",") }}%</strong></div>
+  <div class="bar" aria-hidden="true"><i style="width:{{ h.persen }}%"></i></div>
+  <div class="kecil">Gejala cocok: {{ h.cocok | join('; ') }}</div>
+  <div class="kecil">{{ h.jumlah_kelompok }} kelompok bukti; pola pembeda {{ 'cukup menurut aturan' if h.pola_cukup else 'belum cukup' }}.</div>
+  {% if h.solusi %}
+  <p><strong>Penanganan khusus (setelah verifikasi)</strong></p>
+  <ol>{% for s in h.solusi %}<li>{{ s }}</li>{% endfor %}</ol>
+  {% endif %}
+  <details>
+  <summary>Rincian perhitungan CF dan sumber</summary>
+  <ul class="rincian">
+  {% for x in h.rincian %}
+  <li><strong>{{ x.kode }}</strong> {{ x.gejala }}<br>
+  Bobot {{ x.bobot }} × keyakinan {{ x.cf_user }} = {{ "%.3f"|format(x.kontribusi) }}.
+  {{ 'Dihitung' if x.dipakai else 'Tidak dihitung ganda dalam kelompok yang sama' }}.<br>
+  {{ x.alasan }}
+  {% for s in x.sumber %}<a href="{{ kb.referensi[s].url }}" target="_blank" rel="noopener noreferrer">{{ s }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+  </li>{% endfor %}
+  </ul>
+  </details>
+</section>
+{% endfor %}
+{% if hasil.saran_gejala %}
+<section class="kartu">
+<h3>Pengamatan lanjutan</h3>
+<p class="kecil">Periksa gejala berikut atau mintalah bantuan penyuluh. Sistem tidak menganggap gejala yang belum diperiksa sebagai tidak ada.</p>
+<ul>{% for g in hasil.saran_gejala %}<li>{{ g }}: {{ kb.gejala[g] }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+<details class="kartu">
+ <summary>Jejak Forward Chaining</summary>
+ {% if hasil.jejak %}
+ <ol class="rincian">{% for t in hasil.jejak %}<li>Putaran {{ t.putaran }} • {{ t.id }}: {{ t.if | join(' + ') }} → {{ t.then }}</li>{% endfor %}</ol>
+ {% else %}<p>Belum ada aturan yang menghasilkan fakta baru.</p>{% endif %}
+</details>
+{% if hasil.belum_diperiksa|length < kb.gejala|length %}
+{% if item %}
+  <script type="application/json" id="data-riwayat">{{ item|tojson }}</script>
+  <button type="button" class="sekunder" id="simpan-riwayat">Simpan hasil ke riwayat</button>
+  <p class="kecil" id="status-simpan" role="status">Riwayat hanya disimpan di browser perangkat ini, tidak dikirim ke server.</p>
+  {% endif %}
+{% endif %}
+<p class="catatan">Hasil hanya bantuan awal. Periksa bersama penyuluh pertanian sebelum mengambil tindakan terhadap tanaman atau menggunakan pestisida.</p>
+</aside>
+{% endif %}
+</div>
+{% endblock %}

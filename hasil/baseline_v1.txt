@@ -1,0 +1,26 @@
+Akurasi top-1: 24/24 = 100.00%
+
+Confusion matrix (baris = acuan literatur, kolom = prediksi sistem)
+       P01  P02  P03  P04  P05    -
+  P01    5    0    0    0    0    0
+  P02    0    5    0    0    0    0
+  P03    0    0    5    0    0    0
+  P04    0    0    0    5    0    0
+  P05    0    0    0    0    3    0
+    -    0    0    0    0    0    1
+
+Kelas   Presisi  Recall   F1
+  P01   1.00     1.00    1.00
+  P02   1.00     1.00    1.00
+  P03   1.00     1.00    1.00
+  P04   1.00     1.00    1.00
+  P05   1.00     1.00    1.00
+    -   1.00     1.00    1.00
+
+Kasus sulit (tidak dihitung dalam akurasi):
+ - {'G05': 0.8, 'G06': 0.8} -> [('Layu Fusarium', 72.96), ('Layu Bakteri', 72.96)]
+    Layu + batang cokelat tanpa lendir/akar busuk: sumber menyebut gejalanya mirip. Sistem tidak dapat membedakan Layu Fusarium dan Layu Bakteri.
+ - {'G04': 0.8} -> [('Layu Fusarium', 40.0), ('Bercak Daun Cercospora', 32.0)]
+    Hanya daun bawah menguning: tidak spesifik (Fusarium dan Cercospora).
+
+Tabel pengujian ditulis ke hasil_uji.csv

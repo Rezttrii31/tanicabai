@@ -1,0 +1,928 @@
+{
+  "_catatan": "v2.0; bobot rancangan berbasis literatur, bukan penilaian pakar proyek. Model dukungan positif, bukan peluang atau validasi lapangan. Seluruh sumber diakses 14 Desember 2026.",
+  "rubrik": {
+    "0.9": "Gejala pembeda yang kuat dalam lingkup lima penyakit, bukan patognomonik.",
+    "0.7–0.8": "Gejala relatif khas atau menonjol.",
+    "0.4–0.6": "Gejala pendukung atau tumpang tindih.",
+    "catatan": "Rubrik desain konservatif, bukan standar universal. Bobot maksimum 0.9 untuk profil utama."
+  },
+  "skala": [
+    {
+      "label": "Belum tahu / belum diperiksa",
+      "nilai": null
+    },
+    {
+      "label": "Tidak ada (sudah diperiksa)",
+      "nilai": 0
+    },
+    {
+      "label": "Sedikit yakin ada",
+      "nilai": 0.4
+    },
+    {
+      "label": "Cukup yakin ada",
+      "nilai": 0.6
+    },
+    {
+      "label": "Yakin ada",
+      "nilai": 0.8
+    },
+    {
+      "label": "Sangat yakin ada",
+      "nilai": 1.0
+    }
+  ],
+  "gejala": {
+    "G01": "Buah berbercak cekung cokelat/hitam",
+    "G02": "Bercak buah melebar dengan titik-titik hitam",
+    "G03": "Buah mengering dan keriput",
+    "G04": "Daun menguning dari bagian bawah",
+    "G05": "Tanaman layu mendadak walau tanah lembap",
+    "G06": "Batang bagian dalam berwarna cokelat",
+    "G07": "Daun menguning terang, mengecil, dan keriting",
+    "G08": "Tanaman kerdil",
+    "G09": "Bercak bulat kecil pada daun, bagian tengah pucat/putih, tepi lebih gelap",
+    "G10": "Daun mudah gugur",
+    "G11": "Akar membusuk",
+    "G12": "Batang dipotong lalu direndam air keluar lendir putih keruh",
+    "G13": "Tulang daun menguning terang, terutama pada daun pucuk",
+    "G14": "Daun menggulung ke atas atau ke bawah",
+    "G15": "Layu bertambah secara bertahap dari hari ke hari",
+    "G16": "Daun menguning ketika banyak bercak daun"
+  },
+  "penyakit": [
+    {
+      "kode": "P01",
+      "nama": "Antraknosa (Patek)",
+      "gejala": {
+        "G01": 0.8,
+        "G02": 0.7,
+        "G03": 0.6
+      },
+      "dasar_cf": {
+        "G01": "Lesi cekung berwarna gelap khas; artikel pembanding tidak mensyaratkan cekung.",
+        "G02": "Titik hitam pada bercak meluas; satu kelompok dengan G01 agar tidak dihitung ganda.",
+        "G03": "Buah keriput tercantum dalam tabel; tidak spesifik jika berdiri sendiri."
+      },
+      "solusi": [
+        "Dokumentasikan pola bercak dan cek buah lain.",
+        "Jaga kebersihan kebun dan hindari membasahi tajuk berlebihan.",
+        "Konfirmasikan kepada penyuluh sebelum tindakan pemusnahan atau penggunaan fungisida."
+      ],
+      "sumber": [
+        "https://repository.pertanian.go.id/server/api/core/bitstreams/9ac2db79-72ed-43ea-bd71-7fb65f64d50b/content#page=19",
+        "https://doi.org/10.31000/jika.v8i3.11847"
+      ],
+      "bukti_bobot": {
+        "G01": {
+          "kelompok": "lesi_buah",
+          "sumber": [
+            "ANT",
+            "J24"
+          ],
+          "alasan": "Lesi cekung berwarna gelap khas; artikel pembanding tidak mensyaratkan cekung.",
+          "jenis": "rubrik_literatur",
+          "pembanding": {
+            "nilai": 1.0,
+            "detail": "J24 G13; MB 1, MD 0; bercak gelap lebih umum",
+            "sumber": "J24"
+          }
+        },
+        "G02": {
+          "kelompok": "lesi_buah",
+          "sumber": [
+            "ANT"
+          ],
+          "alasan": "Titik hitam pada bercak meluas; satu kelompok dengan G01 agar tidak dihitung ganda.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G03": {
+          "kelompok": "kerusakan_buah",
+          "sumber": [
+            "J24"
+          ],
+          "alasan": "Buah keriput tercantum dalam tabel; tidak spesifik jika berdiri sendiri.",
+          "jenis": "rubrik_literatur",
+          "pembanding": {
+            "nilai": 0.9,
+            "detail": "J24 G14; MB 1, MD 0.1; padanan buah keriput",
+            "sumber": "J24"
+          }
+        }
+      },
+      "gejala_pembeda": [
+        "G01",
+        "G02",
+        "G03"
+      ]
+    },
+    {
+      "kode": "P02",
+      "nama": "Layu Fusarium",
+      "gejala": {
+        "G04": 0.5,
+        "G06": 0.6,
+        "G11": 0.5,
+        "G15": 0.8
+      },
+      "dasar_cf": {
+        "G04": "Penguningan dari daun bawah merupakan bukti pendukung, bukan ciri tunggal.",
+        "G06": "Pencokelatan pembuluh terjadi pada kedua penyakit layu; bobot utama dibuat setara.",
+        "G11": "Pembusukan akar juga dapat terjadi pada layu bakteri; bukti bersama diberi bobot konservatif.",
+        "G15": "Perkembangan relatif bertahap membantu membedakan dari layu bakteri; bukan kepastian."
+      },
+      "solusi": [
+        "Periksa kondisi drainase dan catat perkembangan kelayuan.",
+        "Hindari memindahkan tanah atau sisa tanaman sakit ke petak lain.",
+        "Minta konfirmasi penyuluh untuk rencana rotasi atau tindakan pengendalian."
+      ],
+      "sumber": [
+        "https://datanonkom.pertanian.go.id/siperditan/media/artikel/32",
+        "https://worldveg.tind.io/record/39505/files/f0107.pdf",
+        "https://doi.org/10.31000/jika.v8i3.11847"
+      ],
+      "bukti_bobot": {
+        "G04": {
+          "kelompok": "daun_bawah",
+          "sumber": [
+            "FUS"
+          ],
+          "alasan": "Penguningan dari daun bawah merupakan bukti pendukung, bukan ciri tunggal.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G06": {
+          "kelompok": "jaringan_batang",
+          "sumber": [
+            "FUS",
+            "BAK",
+            "J24"
+          ],
+          "alasan": "Pencokelatan pembuluh terjadi pada kedua penyakit layu; bobot utama dibuat setara.",
+          "jenis": "rubrik_literatur",
+          "pembanding": {
+            "nilai": 1.0,
+            "detail": "J24 G03; MB 1, MD 0; jaringan batang cokelat",
+            "sumber": "J24"
+          }
+        },
+        "G11": {
+          "kelompok": "akar",
+          "sumber": [
+            "J24",
+            "BAK"
+          ],
+          "alasan": "Pembusukan akar juga dapat terjadi pada layu bakteri; bukti bersama diberi bobot konservatif.",
+          "jenis": "rubrik_literatur",
+          "pembanding": {
+            "nilai": 1.0,
+            "detail": "J24 G02; MB 1, MD 0; pembusukan akar",
+            "sumber": "J24"
+          }
+        },
+        "G15": {
+          "kelompok": "progres_layu",
+          "sumber": [
+            "BAK",
+            "FUS"
+          ],
+          "alasan": "Perkembangan relatif bertahap membantu membedakan dari layu bakteri; bukan kepastian.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        }
+      },
+      "gejala_pembeda": [
+        "G15",
+        "G04",
+        "G06",
+        "G11"
+      ]
+    },
+    {
+      "kode": "P03",
+      "nama": "Layu Bakteri",
+      "gejala": {
+        "G05": 0.8,
+        "G06": 0.6,
+        "G11": 0.5,
+        "G12": 0.9
+      },
+      "dasar_cf": {
+        "G05": "Layu mendadak mendukung layu bakteri; tidak cukup tanpa gejala pembeda lain.",
+        "G06": "Pencokelatan pembuluh juga pada Fusarium; bobot utama setara.",
+        "G11": "Pembusukan akar dapat menyertai layu bakteri akibat bakteri sekunder; tidak spesifik.",
+        "G12": "Aliran lendir dari jaringan batang terendam merupakan pembeda penting; tetap perlu konfirmasi."
+      },
+      "solusi": [
+        "Mintalah penyuluh memeriksa tanda lendir bakteri dan akar/batang.",
+        "Hindari memindahkan tanah, aliran air atau alat yang berpotensi tercemar.",
+        "Perbaiki drainase; tentukan tindakan pengendalian setelah pemeriksaan."
+      ],
+      "sumber": [
+        "https://worldveg.tind.io/record/39505/files/f0107.pdf",
+        "https://repository.pertanian.go.id/server/api/core/bitstreams/dc8bbde1-4867-4355-9f8a-d0d1c5d3e52a/content#page=24",
+        "https://datanonkom.pertanian.go.id/siperditan/media/artikel/32",
+        "https://doi.org/10.31000/jika.v8i3.11847"
+      ],
+      "bukti_bobot": {
+        "G05": {
+          "kelompok": "progres_layu",
+          "sumber": [
+            "BAK",
+            "BAKID"
+          ],
+          "alasan": "Layu mendadak mendukung layu bakteri; tidak cukup tanpa gejala pembeda lain.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G06": {
+          "kelompok": "jaringan_batang",
+          "sumber": [
+            "BAK",
+            "FUS",
+            "J24"
+          ],
+          "alasan": "Pencokelatan pembuluh juga pada Fusarium; bobot utama setara.",
+          "jenis": "rubrik_literatur",
+          "pembanding": {
+            "nilai": 0.7,
+            "detail": "J24 G06; MB 0.8, MD 0.1; jaringan bawah batang kecokelatan",
+            "sumber": "J24"
+          }
+        },
+        "G11": {
+          "kelompok": "akar",
+          "sumber": [
+            "BAK"
+          ],
+          "alasan": "Pembusukan akar dapat menyertai layu bakteri akibat bakteri sekunder; tidak spesifik.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G12": {
+          "kelompok": "lendir_bakteri",
+          "sumber": [
+            "BAK",
+            "BAKID"
+          ],
+          "alasan": "Aliran lendir dari jaringan batang terendam merupakan pembeda penting; tetap perlu konfirmasi.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        }
+      },
+      "gejala_pembeda": [
+        "G12",
+        "G05"
+      ]
+    },
+    {
+      "kode": "P04",
+      "nama": "Virus Kuning",
+      "gejala": {
+        "G07": 0.8,
+        "G08": 0.5,
+        "G13": 0.8,
+        "G14": 0.6
+      },
+      "dasar_cf": {
+        "G07": "Daun kuning, mengecil dan mengeriting merupakan pola yang menonjol; terkait G14.",
+        "G08": "Kerdil dapat pula memiliki penyebab lain; bukti pendukung.",
+        "G13": "Penguningan tulang daun dari pucuk mendukung virus kuning.",
+        "G14": "Daun menggulung tidak spesifik; satu kelompok dengan G07."
+      },
+      "solusi": [
+        "Amati perubahan tulang daun dan keberadaan kutu kebul.",
+        "Jaga kebersihan gulma; pantau tanaman sekitar.",
+        "Konfirmasikan penyebab virus dan strategi pengendalian vektornya kepada penyuluh."
+      ],
+      "sumber": [
+        "https://datanonkom.pertanian.go.id/siperditan/media/artikel/53"
+      ],
+      "bukti_bobot": {
+        "G07": {
+          "kelompok": "perubahan_bentuk_daun",
+          "sumber": [
+            "VIR"
+          ],
+          "alasan": "Daun kuning, mengecil dan mengeriting merupakan pola yang menonjol; terkait G14.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G08": {
+          "kelompok": "pertumbuhan",
+          "sumber": [
+            "VIR"
+          ],
+          "alasan": "Kerdil dapat pula memiliki penyebab lain; bukti pendukung.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G13": {
+          "kelompok": "tulang_daun",
+          "sumber": [
+            "VIR"
+          ],
+          "alasan": "Penguningan tulang daun dari pucuk mendukung virus kuning.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G14": {
+          "kelompok": "perubahan_bentuk_daun",
+          "sumber": [
+            "VIR"
+          ],
+          "alasan": "Daun menggulung tidak spesifik; satu kelompok dengan G07.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        }
+      },
+      "gejala_pembeda": [
+        "G13",
+        "G07",
+        "G08",
+        "G14"
+      ]
+    },
+    {
+      "kode": "P05",
+      "nama": "Bercak Daun Cercospora",
+      "gejala": {
+        "G09": 0.9,
+        "G10": 0.6,
+        "G16": 0.5
+      },
+      "dasar_cf": {
+        "G09": "Bercak bulat berpusat pucat dengan pinggir gelap; cocok pola mata kodok.",
+        "G10": "Gugurnya daun dapat mengikuti banyak bercak; tidak spesifik.",
+        "G16": "Daun menguning saat bercak banyak; tidak mengasumsikan posisi daun bawah."
+      },
+      "solusi": [
+        "Amati bentuk bercak pada beberapa daun.",
+        "Kurangi kelembapan daun dan jaga kebersihan kebun.",
+        "Konfirmasikan penyakit sebelum menggunakan fungisida."
+      ],
+      "sumber": [
+        "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-cercospora-frogeye-leaf-spot",
+        "https://worldveg.tind.io/record/39507/files/f0109.pdf",
+        "https://doi.org/10.31000/jika.v8i3.11847"
+      ],
+      "bukti_bobot": {
+        "G09": {
+          "kelompok": "lesi_daun",
+          "sumber": [
+            "CER",
+            "CER2",
+            "J24"
+          ],
+          "alasan": "Bercak bulat berpusat pucat dengan pinggir gelap; cocok pola mata kodok.",
+          "jenis": "padanan_numerik_literatur",
+          "pembanding": {
+            "nilai": 0.9,
+            "detail": "J24 G12; MB 1, MD 0.1; bercak mata kodok; padanan pola, bukan validasi",
+            "sumber": "J24"
+          }
+        },
+        "G10": {
+          "kelompok": "kerusakan_daun",
+          "sumber": [
+            "CER",
+            "CER2"
+          ],
+          "alasan": "Gugurnya daun dapat mengikuti banyak bercak; tidak spesifik.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        },
+        "G16": {
+          "kelompok": "kerusakan_daun",
+          "sumber": [
+            "CER",
+            "CER2"
+          ],
+          "alasan": "Daun menguning saat bercak banyak; tidak mengasumsikan posisi daun bawah.",
+          "jenis": "rubrik_literatur",
+          "pembanding": null
+        }
+      },
+      "gejala_pembeda": [
+        "G09",
+        "G16",
+        "G10"
+      ]
+    }
+  ],
+  "versi": "2.0",
+  "referensi": {
+    "FC": {
+      "judul": "Poole & Mackworth (2023), Artificial Intelligence: Foundations of Computational Agents, 3e, §5.3, Bottom-Up Proof Procedure",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S3.html"
+    },
+    "CF": {
+      "judul": "Shortliffe & Buchanan (1975), A model of inexact reasoning in medicine, Mathematical Biosciences 23, 351–379",
+      "url": "https://doi.org/10.1016/0025-5564(75)90047-4"
+    },
+    "J24": {
+      "judul": "Jamaludin, Bhakti & Irawan (2024), Expert System Hama Penyakit Cabai Menggunakan Metode Forward Chaining dan Certainty Factor Berbasis Website, JIKA 8(3), 318–325, tabel 3–4 hal. 321",
+      "url": "https://doi.org/10.31000/jika.v8i3.11847",
+      "pdf": "https://jurnal.umt.ac.id/index.php/jika/article/download/11847/5386"
+    },
+    "ANT": {
+      "judul": "BPTP Maluku (2016), Hama Penyakit Utama Tanaman Cabai, Bawang Merah dan Pengendaliannya, §3.1 hal. 13",
+      "url": "https://repository.pertanian.go.id/server/api/core/bitstreams/9ac2db79-72ed-43ea-bd71-7fb65f64d50b/content#page=19"
+    },
+    "FUS": {
+      "judul": "Kementerian Pertanian, Si-PERDITAN, Pengendalian Layu Fusarium pada Tanaman Cabai, Gejala Serangan",
+      "url": "https://datanonkom.pertanian.go.id/siperditan/media/artikel/32"
+    },
+    "BAK": {
+      "judul": "AVRDC – The World Vegetable Center, Pepper Diseases: Bacterial Wilt, Symptoms",
+      "url": "https://worldveg.tind.io/record/39505/files/f0107.pdf"
+    },
+    "BAKID": {
+      "judul": "Rosdiana, Asaad & Mantau (2011), Teknologi Budidaya Cabai Rawit, BPTP Gorontalo, ISBN 978-602-95813-9-3, hal. 19",
+      "url": "https://repository.pertanian.go.id/server/api/core/bitstreams/dc8bbde1-4867-4355-9f8a-d0d1c5d3e52a/content#page=24"
+    },
+    "VIR": {
+      "judul": "Kementerian Pertanian, Si-PERDITAN, Pengendalian Virus Kuning pada Tanaman Cabai, Gejala serangan",
+      "url": "https://datanonkom.pertanian.go.id/siperditan/media/artikel/53"
+    },
+    "CER": {
+      "judul": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) – Cercospora (Frogeye) Leaf Spot, revisi Maret 2026, Symptoms",
+      "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-cercospora-frogeye-leaf-spot"
+    },
+    "CER2": {
+      "judul": "AVRDC – The World Vegetable Center, Pepper Diseases: Cercospora Leaf Spot, Symptoms",
+      "url": "https://worldveg.tind.io/record/39507/files/f0109.pdf"
+    }
+  },
+  "kebijakan": {
+    "minimal_cf": 0.6,
+    "margin_cf": 0.1,
+    "minimal_keyakinan_pola": 0.6,
+    "catatan": "Ambang heuristik prototipe (belum dikalibrasi). Dua pola pembeda yang kuat diperlakukan sebagai kemungkinan lebih dari satu penyebab; bukan bukti koinfeksi."
+  },
+  "aturan": [
+    {
+      "id": "R001",
+      "if": [
+        "G01"
+      ],
+      "then": "POLA_BUAH_BERCAK",
+      "sumber": [
+        "ANT"
+      ]
+    },
+    {
+      "id": "R002",
+      "if": [
+        "G02"
+      ],
+      "then": "POLA_BUAH_BERCAK",
+      "sumber": [
+        "ANT"
+      ]
+    },
+    {
+      "id": "R003",
+      "if": [
+        "POLA_BUAH_BERCAK"
+      ],
+      "then": "KANDIDAT_P01",
+      "sumber": [
+        "ANT"
+      ]
+    },
+    {
+      "id": "R004",
+      "if": [
+        "G03"
+      ],
+      "then": "POLA_BUAH_KERING",
+      "sumber": [
+        "J24"
+      ]
+    },
+    {
+      "id": "R005",
+      "if": [
+        "POLA_BUAH_KERING"
+      ],
+      "then": "KANDIDAT_P01",
+      "sumber": [
+        "J24"
+      ]
+    },
+    {
+      "id": "R006",
+      "if": [
+        "G06"
+      ],
+      "then": "POLA_LAYU_VASKULAR",
+      "sumber": [
+        "FUS",
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": "R007",
+      "if": [
+        "G11"
+      ],
+      "then": "POLA_LAYU_VASKULAR",
+      "sumber": [
+        "FUS",
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": "R008",
+      "if": [
+        "POLA_LAYU_VASKULAR"
+      ],
+      "then": "KANDIDAT_P02",
+      "sumber": [
+        "FUS",
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": "R009",
+      "if": [
+        "POLA_LAYU_VASKULAR"
+      ],
+      "then": "KANDIDAT_P03",
+      "sumber": [
+        "FUS",
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": "R010",
+      "if": [
+        "G04"
+      ],
+      "then": "POLA_LAYU_BAWAH_BERTAHAP",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": "R011",
+      "if": [
+        "G15"
+      ],
+      "then": "POLA_LAYU_BAWAH_BERTAHAP",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": "R012",
+      "if": [
+        "POLA_LAYU_BAWAH_BERTAHAP"
+      ],
+      "then": "KANDIDAT_P02",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": "R013",
+      "if": [
+        "G05"
+      ],
+      "then": "POLA_LAYU_MENDADAK",
+      "sumber": [
+        "BAK"
+      ]
+    },
+    {
+      "id": "R014",
+      "if": [
+        "POLA_LAYU_MENDADAK"
+      ],
+      "then": "KANDIDAT_P03",
+      "sumber": [
+        "BAK"
+      ]
+    },
+    {
+      "id": "R015",
+      "if": [
+        "G12"
+      ],
+      "then": "POLA_LENDIR",
+      "sumber": [
+        "BAK",
+        "BAKID"
+      ]
+    },
+    {
+      "id": "R016",
+      "if": [
+        "POLA_LENDIR"
+      ],
+      "then": "KANDIDAT_P03",
+      "sumber": [
+        "BAK",
+        "BAKID"
+      ]
+    },
+    {
+      "id": "R017",
+      "if": [
+        "G07"
+      ],
+      "then": "POLA_DAUN_VIRUS",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R018",
+      "if": [
+        "G13"
+      ],
+      "then": "POLA_DAUN_VIRUS",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R019",
+      "if": [
+        "G14"
+      ],
+      "then": "POLA_DAUN_VIRUS",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R020",
+      "if": [
+        "POLA_DAUN_VIRUS"
+      ],
+      "then": "KANDIDAT_P04",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R021",
+      "if": [
+        "G08"
+      ],
+      "then": "POLA_KERDIL",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R022",
+      "if": [
+        "POLA_KERDIL"
+      ],
+      "then": "KANDIDAT_P04",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R023",
+      "if": [
+        "G09"
+      ],
+      "then": "POLA_BERCAK_DAUN",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    },
+    {
+      "id": "R024",
+      "if": [
+        "POLA_BERCAK_DAUN"
+      ],
+      "then": "KANDIDAT_P05",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    },
+    {
+      "id": "R025",
+      "if": [
+        "G10"
+      ],
+      "then": "POLA_DAUN_RUSAK",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    },
+    {
+      "id": "R026",
+      "if": [
+        "G16"
+      ],
+      "then": "POLA_DAUN_RUSAK",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    },
+    {
+      "id": "R027",
+      "if": [
+        "POLA_DAUN_RUSAK"
+      ],
+      "then": "KANDIDAT_P05",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    },
+    {
+      "id": "R028",
+      "if": [
+        "KANDIDAT_P01",
+        "Y_G01",
+        "Y_G02"
+      ],
+      "then": "BUKTI_CUKUP_P01",
+      "sumber": [
+        "ANT"
+      ]
+    },
+    {
+      "id": "R029",
+      "if": [
+        "KANDIDAT_P01",
+        "Y_G01",
+        "Y_G03"
+      ],
+      "then": "BUKTI_CUKUP_P01",
+      "sumber": [
+        "ANT",
+        "J24"
+      ]
+    },
+    {
+      "id": "R030",
+      "if": [
+        "KANDIDAT_P01",
+        "Y_G02",
+        "Y_G03"
+      ],
+      "then": "BUKTI_CUKUP_P01",
+      "sumber": [
+        "ANT",
+        "J24"
+      ]
+    },
+    {
+      "id": "R031",
+      "if": [
+        "KANDIDAT_P02",
+        "Y_G15",
+        "Y_G04"
+      ],
+      "then": "BUKTI_CUKUP_P02",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": "R032",
+      "if": [
+        "KANDIDAT_P02",
+        "Y_G15",
+        "Y_G06"
+      ],
+      "then": "BUKTI_CUKUP_P02",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": "R033",
+      "if": [
+        "KANDIDAT_P02",
+        "Y_G15",
+        "Y_G11"
+      ],
+      "then": "BUKTI_CUKUP_P02",
+      "sumber": [
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": "R034",
+      "if": [
+        "KANDIDAT_P02",
+        "Y_G04",
+        "Y_G06"
+      ],
+      "then": "BUKTI_CUKUP_P02",
+      "sumber": [
+        "FUS"
+      ]
+    },
+    {
+      "id": "R035",
+      "if": [
+        "KANDIDAT_P02",
+        "Y_G04",
+        "Y_G11"
+      ],
+      "then": "BUKTI_CUKUP_P02",
+      "sumber": [
+        "FUS",
+        "J24"
+      ]
+    },
+    {
+      "id": "R036",
+      "if": [
+        "KANDIDAT_P03",
+        "Y_G12"
+      ],
+      "then": "BUKTI_CUKUP_P03",
+      "sumber": [
+        "BAK",
+        "BAKID"
+      ]
+    },
+    {
+      "id": "R037",
+      "if": [
+        "KANDIDAT_P04",
+        "Y_G07",
+        "Y_G08"
+      ],
+      "then": "BUKTI_CUKUP_P04",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R038",
+      "if": [
+        "KANDIDAT_P04",
+        "Y_G07",
+        "Y_G13"
+      ],
+      "then": "BUKTI_CUKUP_P04",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R040",
+      "if": [
+        "KANDIDAT_P04",
+        "Y_G13",
+        "Y_G08"
+      ],
+      "then": "BUKTI_CUKUP_P04",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R041",
+      "if": [
+        "KANDIDAT_P04",
+        "Y_G13",
+        "Y_G14"
+      ],
+      "then": "BUKTI_CUKUP_P04",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": "R042",
+      "if": [
+        "KANDIDAT_P05",
+        "Y_G09"
+      ],
+      "then": "BUKTI_CUKUP_P05",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    }
+  ]
+}

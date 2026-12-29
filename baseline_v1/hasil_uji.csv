@@ -1,0 +1,25 @@
+﻿No,Gejala dipilih (CF pengguna),Hasil sistem,Acuan literatur,Sesuai?
+1,"G01 (0,8), G02 (0,6)","Antraknosa (Patek) 79,12%",Antraknosa (Patek),Ya
+2,"G01 (1,0), G02 (0,8), G03 (0,6)","Antraknosa (Patek) 94,37%",Antraknosa (Patek),Ya
+3,"G01 (0,6), G03 (0,8)","Antraknosa (Patek) 72,96%",Antraknosa (Patek),Ya
+4,"G02 (0,8), G03 (0,6)","Antraknosa (Patek) 71,84%",Antraknosa (Patek),Ya
+5,"G01 (0,8), G02 (0,8), G10 (0,4)","Antraknosa (Patek) 84,16%; Bercak Daun Cercospora 24,0%",Antraknosa (Patek),Ya
+6,"G04 (0,6), G05 (0,8), G06 (0,6), G11 (1,0)","Layu Fusarium 90,68%; Layu Bakteri 66,72%; Bercak Daun Cercospora 24,0%",Layu Fusarium,Ya
+7,"G04 (0,8), G06 (0,8), G11 (0,8)","Layu Fusarium 83,78%; Layu Bakteri 48,0%; Bercak Daun Cercospora 32,0%",Layu Fusarium,Ya
+8,"G05 (0,6), G11 (0,8)","Layu Fusarium 66,72%; Layu Bakteri 36,0%",Layu Fusarium,Ya
+9,"G04 (0,8), G05 (0,8), G11 (0,6)","Layu Fusarium 80,03%; Layu Bakteri 48,0%; Bercak Daun Cercospora 32,0%",Layu Fusarium,Ya
+10,"G06 (0,8), G11 (1,0)","Layu Fusarium 79,2%; Layu Bakteri 48,0%",Layu Fusarium,Ya
+11,"G05 (0,8), G06 (0,6), G12 (1,0)","Layu Bakteri 96,67%; Layu Fusarium 66,72%",Layu Bakteri,Ya
+12,"G12 (0,8)","Layu Bakteri 72,0%",Layu Bakteri,Ya
+13,"G05 (1,0), G12 (0,6)","Layu Bakteri 81,6%; Layu Fusarium 60,0%",Layu Bakteri,Ya
+14,"G06 (0,8), G12 (1,0)","Layu Bakteri 94,8%; Layu Fusarium 48,0%",Layu Bakteri,Ya
+15,"G05 (0,6), G06 (0,8), G12 (0,8)","Layu Bakteri 90,68%; Layu Fusarium 66,72%",Layu Bakteri,Ya
+16,"G07 (1,0), G08 (0,8)","Virus Kuning 95,6%",Virus Kuning,Ya
+17,"G13 (0,8), G14 (0,8)","Virus Kuning 84,16%",Virus Kuning,Ya
+18,"G07 (0,8), G13 (0,6), G08 (0,6), G14 (0,6)","Virus Kuning 95,1%",Virus Kuning,Ya
+19,"G13 (1,0), G08 (0,6)","Virus Kuning 88,4%",Virus Kuning,Ya
+20,"G07 (0,6), G14 (0,8)","Virus Kuning 79,76%",Virus Kuning,Ya
+21,"G09 (0,8), G10 (0,6)","Bercak Daun Cercospora 82,08%",Bercak Daun Cercospora,Ya
+22,"G09 (1,0), G04 (0,6)","Bercak Daun Cercospora 92,4%; Layu Fusarium 30,0%",Bercak Daun Cercospora,Ya
+23,"G09 (0,6), G10 (0,8), G04 (0,4)","Bercak Daun Cercospora 79,91%; Layu Fusarium 20,0%",Bercak Daun Cercospora,Ya
+24,(kosong),Tidak teridentifikasi,Tidak teridentifikasi,Ya

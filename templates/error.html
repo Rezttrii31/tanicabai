@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block konten %}
+<h2>Masukan tidak valid</h2>
+<div class="kosong">{{ pesan }}</div>
+<p><a href="{{ url_for('index') }}">Kembali ke formulir</a></p>
+{% endblock %}

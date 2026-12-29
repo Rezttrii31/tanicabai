@@ -1,0 +1,19 @@
+REGRESI_ASLI 24 skenario {'indikasi': 18, 'bukti_minim': 3, 'ambigu': 2, 'tidak_teridentifikasi': 1}
+  top1_mentah: benar 21/24, akurasi 87.50%; cakupan 100.00%; akurasi selektif 87.50%
+  keputusan_akhir: benar 19/24, akurasi 79.17%; cakupan 79.17%; akurasi selektif 100.00%
+  keputusan_penyakit_saja: benar 18/23, akurasi 78.26%; cakupan 78.26%; akurasi selektif 100.00%
+TAMBAHAN 36 skenario {'indikasi': 16, 'ambigu': 8, 'bukti_minim': 8, 'tidak_teridentifikasi': 4}
+  top1_mentah: benar 20/20, akurasi 100.00%; cakupan 100.00%; akurasi selektif 100.00%
+  keputusan_akhir: benar 20/20, akurasi 100.00%; cakupan 100.00%; akurasi selektif 100.00%
+  keputusan_penyakit_saja: benar 16/16, akurasi 100.00%; cakupan 100.00%; akurasi selektif 100.00%
+  Kontrak perilaku: 36/36
+GABUNGAN 60 skenario {'indikasi': 34, 'bukti_minim': 11, 'ambigu': 10, 'tidak_teridentifikasi': 5}
+  top1_mentah: benar 41/44, akurasi 93.18%; cakupan 100.00%; akurasi selektif 93.18%
+  keputusan_akhir: benar 39/44, akurasi 88.64%; cakupan 88.64%; akurasi selektif 100.00%
+  keputusan_penyakit_saja: benar 34/39, akurasi 87.18%; cakupan 87.18%; akurasi selektif 100.00%
+  Kontrak perilaku: 36/36
+KASUS SULIT ASLI:
+  S1: ambigu; P03 81.28%; P02 48.00%; keputusan ABSTAIN
+  S2: bukti_minim; P02 40.00%; keputusan ABSTAIN
+SENSITIVITAS: {'n_varian': 41, 'maks_perubahan_status': 3, 'maks_perubahan_keputusan': 2}
+CSV dan JSON tersimpan di hasil/

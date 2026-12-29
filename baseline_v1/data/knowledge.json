@@ -1,0 +1,76 @@
+{
+  "_catatan": "CF pakar disusun dengan rubrik berbasis literatur (lihat 'rubrik'), BELUM divalidasi pakar lapangan. Ganti/validasi dengan penyuluh pertanian bila memungkinkan.",
+  "rubrik": {
+    "0.9-1.0": "Disebut sumber sebagai pembeda antarpenyakit",
+    "0.7-0.8": "Gejala utama dan khas penyakit tersebut",
+    "0.4-0.6": "Gejala pendukung atau muncul pada beberapa penyakit",
+    "0.1-0.3": "Jarang atau tidak spesifik"
+  },
+  "skala": [
+    {"label": "Tidak", "nilai": 0},
+    {"label": "Sedikit yakin", "nilai": 0.4},
+    {"label": "Cukup yakin", "nilai": 0.6},
+    {"label": "Yakin", "nilai": 0.8},
+    {"label": "Sangat yakin", "nilai": 1.0}
+  ],
+  "gejala": {
+    "G01": "Buah berbercak cekung cokelat/hitam",
+    "G02": "Bercak buah melebar dengan titik-titik hitam",
+    "G03": "Buah mengering dan keriput",
+    "G04": "Daun menguning dari bagian bawah",
+    "G05": "Tanaman layu mendadak walau tanah lembap",
+    "G06": "Batang bagian dalam berwarna cokelat",
+    "G07": "Daun menguning terang, mengecil, dan keriting",
+    "G08": "Tanaman kerdil",
+    "G09": "Bercak bulat kecil pada daun, bagian tengah pucat/putih, tepi lebih gelap",
+    "G10": "Daun mudah gugur",
+    "G11": "Akar membusuk",
+    "G12": "Batang dipotong lalu direndam air keluar lendir putih keruh",
+    "G13": "Tulang daun menguning terang, terutama pada daun pucuk",
+    "G14": "Daun menggulung ke atas atau ke bawah"
+  },
+  "penyakit": [
+    {"kode": "P01", "nama": "Antraknosa (Patek)",
+     "gejala": {"G01": 0.8, "G02": 0.7, "G03": 0.6},
+     "dasar_cf": {
+       "G01": "utama: bercak cokelat kehitaman, lesi cekung pada buah",
+       "G02": "khas: titik hitam kecil di tengah bercak (spora jamur)",
+       "G03": "pendukung: buah keriput dan kering pada serangan berat"},
+     "solusi": ["Pangkas dan musnahkan bagian tanaman yang terinfeksi (dibakar).", "Atur jarak tanam agar tidak lembap.", "Gunakan fungisida sesuai anjuran label."],
+     "sumber": ["https://repository.pertanian.go.id/bitstreams/b0df9a4b-1552-41f7-b901-40abeb7ad05f/download", "https://snllb.ulm.ac.id/prosiding/index.php/snllb-lit/article/download/398/401"]},
+    {"kode": "P02", "nama": "Layu Fusarium",
+     "gejala": {"G04": 0.5, "G05": 0.6, "G06": 0.6, "G11": 0.6},
+     "dasar_cf": {
+       "G04": "pendukung: gejala awal, juga ada pada Cercospora",
+       "G05": "pendukung: layu juga pada Layu Bakteri, sumber tidak membedakan",
+       "G06": "pendukung: pembuluh cokelat juga pada Layu Bakteri",
+       "G11": "pendukung: akar/pangkal batang cokelat dan membusuk"},
+     "solusi": ["Cabut tanaman sakit dan musnahkan.", "Perbaiki drainase lahan.", "Lakukan rotasi tanaman."],
+     "sumber": ["https://datanonkom.pertanian.go.id/siperditan/media/artikel/32", "https://etd.repository.ugm.ac.id/penelitian/detail/103375"]},
+    {"kode": "P03", "nama": "Layu Bakteri",
+     "gejala": {"G05": 0.6, "G06": 0.6, "G12": 0.9},
+     "dasar_cf": {
+       "G05": "pendukung: layu juga pada Layu Fusarium, sumber tidak membedakan",
+       "G06": "pendukung: pembuluh cokelat juga pada Layu Fusarium",
+       "G12": "pembeda: lendir putih susu pada batang dipotong (stadium lanjut)"},
+     "solusi": ["Cabut dan musnahkan tanaman sakit.", "Rotasi dengan tanaman non-Solanaceae.", "Buat guludan agar tidak tergenang."],
+     "sumber": ["https://datanonkom.pertanian.go.id/siperditan/media/artikel/128"]},
+    {"kode": "P04", "nama": "Virus Kuning",
+     "gejala": {"G07": 0.9, "G08": 0.7, "G13": 0.8, "G14": 0.7},
+     "dasar_cf": {
+       "G07": "pembeda: daun kuning terang, mengecil, keriting pada infeksi lanjut",
+       "G08": "utama: tanaman kerdil pada infeksi lanjut",
+       "G13": "utama: tulang daun kuning terang mulai dari daun pucuk",
+       "G14": "utama: daun menggulung ke atas/bawah"},
+     "solusi": ["Cabut dan musnahkan tanaman bergejala (dibakar).", "Kendalikan kutu kebul, misalnya dengan perangkap likat kuning.", "Bersihkan gulma yang menjadi inang virus."],
+     "sumber": ["https://datanonkom.pertanian.go.id/siperditan/media/artikel/53", "https://journal.ipb.ac.id/index.php/jfiti/article/download/35259/25136"]},
+    {"kode": "P05", "nama": "Bercak Daun Cercospora",
+     "gejala": {"G04": 0.4, "G09": 0.9, "G10": 0.6},
+     "dasar_cf": {
+       "G04": "pendukung: daun menguning bila bercak banyak, umum pada penyakit lain",
+       "G09": "pembeda: bercak bulat kecil, pusat pucat/putih, tepi lebih gelap",
+       "G10": "pendukung: daun gugur bila bercak banyak"},
+     "solusi": ["Pangkas daun sakit.", "Jaga kebersihan lahan.", "Gunakan fungisida sesuai anjuran label."],
+     "sumber": ["https://datanonkom.pertanian.go.id/siperditan/media/artikel/38", "https://journal.bio.unsoed.ac.id/index.php/scribio/article/download/554/pdf"]}
+  ]
+}

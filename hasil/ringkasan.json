@@ -1,0 +1,1329 @@
+{
+  "catatan": "Skenario sintetis; raw top-1 tidak menyatakan diagnosis. Keputusan akhir menggunakan abstain bila bukti tidak cukup/ambigu. Acuan null hanya dinilai dengan kontrak perilaku; tidak dimasukkan ke akurasi penyakit.",
+  "regresi_asli": {
+    "n_skenario": 24,
+    "status": {
+      "indikasi": 18,
+      "bukti_minim": 3,
+      "ambigu": 2,
+      "tidak_teridentifikasi": 1
+    },
+    "top1_mentah": {
+      "n": 24,
+      "benar": 21,
+      "akurasi": 0.875,
+      "cakupan": 1.0,
+      "ditetapkan": 24,
+      "abstain": 0,
+      "akurasi_selektif": 0.875,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 5,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 2,
+          "P03": 3,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 5,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 5,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 3,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 1,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285714
+        },
+        "P03": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 0,
+          "n": 5,
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693
+        },
+        "P04": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P05": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "n": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "keputusan_akhir": {
+      "n": 24,
+      "benar": 19,
+      "akurasi": 0.7916666666666666,
+      "cakupan": 0.7916666666666666,
+      "ditetapkan": 19,
+      "abstain": 5,
+      "akurasi_selektif": 1.0,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 5,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 1,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 4
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 5,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 4,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 1
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 3,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 1,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 4,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "P03": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P04": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "P05": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "n": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "n": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "keputusan_penyakit_saja": {
+      "n": 23,
+      "benar": 18,
+      "akurasi": 0.782608695652174,
+      "cakupan": 0.782608695652174,
+      "ditetapkan": 18,
+      "abstain": 5,
+      "akurasi_selektif": 1.0,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 5,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 1,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 4
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 5,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 4,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 1
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 3,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 4,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "P03": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P04": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "P05": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "n": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "seri_mentah": 1,
+    "kontrak_n": 0,
+    "kontrak_sesuai": 0
+  },
+  "tambahan": {
+    "n_skenario": 36,
+    "status": {
+      "indikasi": 16,
+      "ambigu": 8,
+      "bukti_minim": 8,
+      "tidak_teridentifikasi": 4
+    },
+    "top1_mentah": {
+      "n": 20,
+      "benar": 20,
+      "akurasi": 1.0,
+      "cakupan": 1.0,
+      "ditetapkan": 20,
+      "abstain": 0,
+      "akurasi_selektif": 1.0,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 3,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 3,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 3,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 3,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 4,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 4,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P03": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P04": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P05": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "n": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "n": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "keputusan_akhir": {
+      "n": 20,
+      "benar": 20,
+      "akurasi": 1.0,
+      "cakupan": 1.0,
+      "ditetapkan": 20,
+      "abstain": 0,
+      "akurasi_selektif": 1.0,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 3,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 3,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 3,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 3,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 4,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 4,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P03": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P04": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P05": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "n": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "n": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "keputusan_penyakit_saja": {
+      "n": 16,
+      "benar": 16,
+      "akurasi": 1.0,
+      "cakupan": 1.0,
+      "ditetapkan": 16,
+      "abstain": 0,
+      "akurasi_selektif": 1.0,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 3,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 3,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 3,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 3,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 4,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P03": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P04": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "n": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P05": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "n": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "seri_mentah": 4,
+    "kontrak_n": 36,
+    "kontrak_sesuai": 36
+  },
+  "gabungan": {
+    "n_skenario": 60,
+    "status": {
+      "indikasi": 34,
+      "bukti_minim": 11,
+      "ambigu": 10,
+      "tidak_teridentifikasi": 5
+    },
+    "top1_mentah": {
+      "n": 44,
+      "benar": 41,
+      "akurasi": 0.9318181818181818,
+      "cakupan": 1.0,
+      "ditetapkan": 44,
+      "abstain": 0,
+      "akurasi_selektif": 0.9318181818181818,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 8,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 5,
+          "P03": 3,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 8,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 8,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 7,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 5,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 3,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1": 0.7692307692307693
+        },
+        "P03": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 0,
+          "n": 8,
+          "precision": 0.7272727272727273,
+          "recall": 1.0,
+          "f1": 0.8421052631578947
+        },
+        "P04": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P05": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "n": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "keputusan_akhir": {
+      "n": 44,
+      "benar": 39,
+      "akurasi": 0.8863636363636364,
+      "cakupan": 0.8863636363636364,
+      "ditetapkan": 39,
+      "abstain": 5,
+      "akurasi_selektif": 1.0,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 8,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 4,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 4
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 8,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 7,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 1
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 7,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 5,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 4,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "P03": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P04": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "P05": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "n": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "n": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "keputusan_penyakit_saja": {
+      "n": 39,
+      "benar": 34,
+      "akurasi": 0.8717948717948718,
+      "cakupan": 0.8717948717948718,
+      "ditetapkan": 34,
+      "abstain": 5,
+      "akurasi_selektif": 1.0,
+      "confusion_matrix": {
+        "P01": {
+          "P01": 8,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P02": {
+          "P01": 0,
+          "P02": 4,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 4
+        },
+        "P03": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 8,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "P04": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 7,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 1
+        },
+        "P05": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 7,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "-": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        },
+        "ABSTAIN": {
+          "P01": 0,
+          "P02": 0,
+          "P03": 0,
+          "P04": 0,
+          "P05": 0,
+          "-": 0,
+          "ABSTAIN": 0
+        }
+      },
+      "per_kelas": {
+        "P01": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P02": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 4,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "P03": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "P04": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "n": 8,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "P05": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "n": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "-": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "n": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "ABSTAIN": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "n": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "seri_mentah": 5,
+    "kontrak_n": 36,
+    "kontrak_sesuai": 36
+  },
+  "kasus_sulit_asli": [
+    {
+      "id": "S1",
+      "kategori": "kasus sulit asli",
+      "input": "{\"G05\": 0.8, \"G06\": 0.8}",
+      "acuan": null,
+      "status_diharapkan": null,
+      "status": "ambigu",
+      "top1_mentah": "P03",
+      "prediksi_akhir": "ABSTAIN",
+      "kandidat": "P03 81.28%; P02 48.00%",
+      "selisih_pp": 33.28,
+      "kontrak_sesuai": null,
+      "dasar": "Layu + batang cokelat tanpa lendir/akar busuk: sumber menyebut gejalanya mirip. Sistem tidak dapat membedakan Layu Fusarium dan Layu Bakteri.",
+      "sumber": "",
+      "alasan_sistem": "Pola layu tumpang tindih dan gejala pembeda belum cukup; selisih skor saja tidak menetapkan penyakit."
+    },
+    {
+      "id": "S2",
+      "kategori": "kasus sulit asli",
+      "input": "{\"G04\": 0.8}",
+      "acuan": null,
+      "status_diharapkan": null,
+      "status": "bukti_minim",
+      "top1_mentah": "P02",
+      "prediksi_akhir": "ABSTAIN",
+      "kandidat": "P02 40.00%",
+      "selisih_pp": null,
+      "kontrak_sesuai": null,
+      "dasar": "Hanya daun bawah menguning: tidak spesifik (Fusarium dan Cercospora).",
+      "sumber": "",
+      "alasan_sistem": "Bukti atau pola gejala pembeda belum cukup. Skor tertinggi tidak menetapkan diagnosis."
+    }
+  ],
+  "sensitivitas": {
+    "n_varian": 41,
+    "maks_perubahan_status": 3,
+    "maks_perubahan_keputusan": 2
+  }
+}

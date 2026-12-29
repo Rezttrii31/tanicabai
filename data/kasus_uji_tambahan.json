@@ -1,0 +1,563 @@
+{
+  "catatan": "36 skenario sintetis berbasis deskripsi literatur dan kebijakan abstain, bukan rekam kasus lapangan. Acuan null berarti tidak ada target penyakit tunggal. Status diharapkan adalah kontrak kebijakan proyek, bukan label klinis. Skenario tanpa bukti menguji kontrak input.",
+  "kasus": [
+    {
+      "id": 25,
+      "kategori": "pola jelas",
+      "input": {
+        "G01": 0.8,
+        "G03": 0.8
+      },
+      "acuan": "P01",
+      "status_diharapkan": "indikasi",
+      "dasar": "Lesi buah gelap dan keriput pada buah yang sama.",
+      "sumber": [
+        "ANT",
+        "J24"
+      ]
+    },
+    {
+      "id": 26,
+      "kategori": "pola jelas",
+      "input": {
+        "G02": 1,
+        "G03": 0.6
+      },
+      "acuan": "P01",
+      "status_diharapkan": "indikasi",
+      "dasar": "Bercak buah dengan titik hitam serta keriput.",
+      "sumber": [
+        "ANT",
+        "J24"
+      ]
+    },
+    {
+      "id": 27,
+      "kategori": "pola jelas",
+      "input": {
+        "G15": 0.8,
+        "G06": 0.8
+      },
+      "acuan": "P02",
+      "status_diharapkan": "indikasi",
+      "dasar": "Progres bertahap dengan jaringan batang berubah warna.",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": 28,
+      "kategori": "pola jelas",
+      "input": {
+        "G15": 0.6,
+        "G04": 0.8,
+        "G11": 0.8
+      },
+      "acuan": "P02",
+      "status_diharapkan": "indikasi",
+      "dasar": "Layu bertahap, daun bawah menguning, kerusakan akar.",
+      "sumber": [
+        "FUS",
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": 29,
+      "kategori": "pola jelas",
+      "input": {
+        "G12": 0.8
+      },
+      "acuan": "P03",
+      "status_diharapkan": "indikasi",
+      "dasar": "Lendir dari batang adalah pembeda penting, indikasi awal saja.",
+      "sumber": [
+        "BAK",
+        "BAKID"
+      ]
+    },
+    {
+      "id": 30,
+      "kategori": "pola jelas",
+      "input": {
+        "G05": 1,
+        "G06": 0.8,
+        "G12": 0.8,
+        "G11": 0.4
+      },
+      "acuan": "P03",
+      "status_diharapkan": "indikasi",
+      "dasar": "Layu mendadak, jaringan cokelat, lendir, akar rusak.",
+      "sumber": [
+        "BAK",
+        "BAKID"
+      ]
+    },
+    {
+      "id": 31,
+      "kategori": "pola jelas",
+      "input": {
+        "G13": 0.8,
+        "G08": 0.8
+      },
+      "acuan": "P04",
+      "status_diharapkan": "indikasi",
+      "dasar": "Tulang daun kuning pada pucuk disertai kerdil.",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": 32,
+      "kategori": "pola jelas",
+      "input": {
+        "G07": 0.8,
+        "G13": 0.6,
+        "G14": 0.8
+      },
+      "acuan": "P04",
+      "status_diharapkan": "indikasi",
+      "dasar": "Daun kuning dan keriting disertai perubahan tulang daun.",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": 33,
+      "kategori": "pola jelas",
+      "input": {
+        "G09": 0.8,
+        "G10": 0.8
+      },
+      "acuan": "P05",
+      "status_diharapkan": "indikasi",
+      "dasar": "Bercak berpusat pucat dan tepi gelap, daun gugur.",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    },
+    {
+      "id": 34,
+      "kategori": "pola jelas",
+      "input": {
+        "G09": 0.8,
+        "G16": 0.6
+      },
+      "acuan": "P05",
+      "status_diharapkan": "indikasi",
+      "dasar": "Bercak mata kodok, daun menguning saat lesi banyak.",
+      "sumber": [
+        "CER",
+        "CER2"
+      ]
+    },
+    {
+      "id": 35,
+      "kategori": "ambigu",
+      "input": {
+        "G06": 0.8,
+        "G11": 0.8
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Jaringan batang cokelat dan pembusukan akar dapat tumpang tindih.",
+      "sumber": [
+        "FUS",
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": 36,
+      "kategori": "ambigu",
+      "input": {
+        "G05": 0.8,
+        "G06": 0.8
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Layu mendadak dan batang cokelat tanpa tanda pembeda yang memadai.",
+      "sumber": [
+        "BAK",
+        "FUS"
+      ]
+    },
+    {
+      "id": 37,
+      "kategori": "ambigu",
+      "input": {
+        "G11": 0.8
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Akar membusuk saja tidak cukup membedakan kedua layu.",
+      "sumber": [
+        "BAK",
+        "J24"
+      ]
+    },
+    {
+      "id": 38,
+      "kategori": "ambigu",
+      "input": {
+        "G01": 0.8,
+        "G03": 0.8,
+        "G07": 0.8,
+        "G13": 0.8
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Pola lesi buah dan pola virus pada satu input; tidak mengasumsikan koinfeksi.",
+      "sumber": [
+        "ANT",
+        "J24",
+        "VIR"
+      ]
+    },
+    {
+      "id": 39,
+      "kategori": "ambigu",
+      "input": {
+        "G09": 1,
+        "G12": 0.8
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Tanda bercak daun dan lendir vaskular; dapat terdapat lebih dari satu penyebab.",
+      "sumber": [
+        "CER",
+        "BAK"
+      ]
+    },
+    {
+      "id": 40,
+      "kategori": "ambigu",
+      "input": {
+        "G04": 0.4,
+        "G16": 0.6
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Dua jenis penguningan daun lemah dan tidak spesifik; tidak menetapkan penyakit.",
+      "sumber": [
+        "FUS",
+        "CER"
+      ]
+    },
+    {
+      "id": 41,
+      "kategori": "ambigu",
+      "input": {
+        "G06": 0.6
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Warna pembuluh cokelat saja bukan pembeda kedua layu.",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": 42,
+      "kategori": "ambigu",
+      "input": {
+        "G15": 0.8,
+        "G05": 0.8,
+        "G06": 0.8
+      },
+      "acuan": null,
+      "status_diharapkan": "ambigu",
+      "dasar": "Masukan progres layu mendadak sekaligus bertahap; perlu klarifikasi waktu.",
+      "sumber": [
+        "FUS",
+        "BAK"
+      ]
+    },
+    {
+      "id": 43,
+      "kategori": "bukti minim",
+      "input": {
+        "G04": 0.8
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Daun bawah menguning saja tidak memastikan Fusarium.",
+      "sumber": [
+        "FUS"
+      ]
+    },
+    {
+      "id": 44,
+      "kategori": "bukti minim",
+      "input": {
+        "G08": 1
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Kerdil dapat disebabkan penyakit/masalah lain.",
+      "sumber": [
+        "VIR"
+      ]
+    },
+    {
+      "id": 45,
+      "kategori": "bukti minim",
+      "input": {
+        "G03": 1
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Buah keriput saja tidak spesifik.",
+      "sumber": [
+        "J24"
+      ]
+    },
+    {
+      "id": 46,
+      "kategori": "bukti minim",
+      "input": {
+        "G10": 1
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Gugur daun saja tidak cukup.",
+      "sumber": [
+        "CER"
+      ]
+    },
+    {
+      "id": 47,
+      "kategori": "bukti minim",
+      "input": {
+        "G12": 0.4
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Keyakinan terhadap ciri pembeda masih rendah.",
+      "sumber": [
+        "BAK"
+      ]
+    },
+    {
+      "id": 48,
+      "kategori": "bukti minim",
+      "input": {
+        "G01": 1
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Lesi tunggal tanpa ciri tambahan; prototipe abstain.",
+      "sumber": [
+        "ANT"
+      ]
+    },
+    {
+      "id": 49,
+      "kategori": "bukti minim",
+      "input": {
+        "G15": 1
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Layu bertahap saja belum cukup menentukan sebab.",
+      "sumber": [
+        "BAK",
+        "FUS"
+      ]
+    },
+    {
+      "id": 50,
+      "kategori": "bukti minim",
+      "input": {
+        "G09": 0.4
+      },
+      "acuan": null,
+      "status_diharapkan": "bukti_minim",
+      "dasar": "Keyakinan rendah pada bentuk bercak; konfirmasi pengamatan.",
+      "sumber": [
+        "CER"
+      ]
+    },
+    {
+      "id": 51,
+      "kategori": "gejala pengganggu",
+      "input": {
+        "G01": 0.8,
+        "G03": 0.8,
+        "G08": 0.4
+      },
+      "acuan": "P01",
+      "status_diharapkan": "indikasi",
+      "dasar": "Pola lesi buah dengan laporan kerdil berkeyakinan rendah.",
+      "sumber": [
+        "ANT",
+        "J24",
+        "VIR"
+      ]
+    },
+    {
+      "id": 52,
+      "kategori": "gejala pengganggu",
+      "input": {
+        "G15": 0.8,
+        "G04": 0.8,
+        "G06": 0.6,
+        "G10": 0.4
+      },
+      "acuan": "P02",
+      "status_diharapkan": "indikasi",
+      "dasar": "Pola layu bertahap disertai tambahan daun gugur yang tidak spesifik.",
+      "sumber": [
+        "FUS",
+        "BAK",
+        "CER"
+      ]
+    },
+    {
+      "id": 53,
+      "kategori": "gejala pengganggu",
+      "input": {
+        "G12": 0.8,
+        "G06": 0.8,
+        "G01": 0.4
+      },
+      "acuan": "P03",
+      "status_diharapkan": "indikasi",
+      "dasar": "Tanda lendir vaskular dengan bercak buah berkeyakinan rendah.",
+      "sumber": [
+        "BAK",
+        "BAKID",
+        "ANT"
+      ]
+    },
+    {
+      "id": 54,
+      "kategori": "gejala pengganggu",
+      "input": {
+        "G07": 0.8,
+        "G13": 0.8,
+        "G16": 0.4
+      },
+      "acuan": "P04",
+      "status_diharapkan": "indikasi",
+      "dasar": "Pola virus kuning dengan penguningan di area bercak berkeyakinan rendah.",
+      "sumber": [
+        "VIR",
+        "CER"
+      ]
+    },
+    {
+      "id": 55,
+      "kategori": "gejala pengganggu",
+      "input": {
+        "G09": 0.8,
+        "G10": 0.8,
+        "G08": 0.4
+      },
+      "acuan": "P05",
+      "status_diharapkan": "indikasi",
+      "dasar": "Pola bercak daun dengan laporan kerdil berkeyakinan rendah.",
+      "sumber": [
+        "CER",
+        "VIR"
+      ]
+    },
+    {
+      "id": 56,
+      "kategori": "gejala pengganggu",
+      "input": {
+        "G09": 0.8,
+        "G16": 0.8,
+        "G01": 0.4
+      },
+      "acuan": "P05",
+      "status_diharapkan": "indikasi",
+      "dasar": "Pola bercak daun disertai lesi buah berkeyakinan rendah.",
+      "sumber": [
+        "CER",
+        "ANT"
+      ]
+    },
+    {
+      "id": 57,
+      "kategori": "tanpa bukti positif",
+      "input": {
+        "G04": 0,
+        "G09": 0
+      },
+      "acuan": "-",
+      "status_diharapkan": "tidak_teridentifikasi",
+      "dasar": "Dua gejala diperiksa dan tidak ada; lainnya belum diperiksa.",
+      "sumber": []
+    },
+    {
+      "id": 58,
+      "kategori": "tanpa bukti positif",
+      "input": {
+        "G01": 0,
+        "G02": 0,
+        "G03": 0,
+        "G04": 0,
+        "G05": 0,
+        "G06": 0,
+        "G07": 0,
+        "G08": 0,
+        "G09": 0,
+        "G10": 0,
+        "G11": 0,
+        "G12": 0,
+        "G13": 0,
+        "G14": 0,
+        "G15": 0,
+        "G16": 0
+      },
+      "acuan": "-",
+      "status_diharapkan": "tidak_teridentifikasi",
+      "dasar": "Seluruh gejala yang tersedia diperiksa dan tidak ada; tidak membuktikan tanaman sehat.",
+      "sumber": []
+    },
+    {
+      "id": 59,
+      "kategori": "tanpa bukti positif",
+      "input": {
+        "G01": null,
+        "G02": null,
+        "G03": null,
+        "G04": null,
+        "G05": null,
+        "G06": null,
+        "G07": null,
+        "G08": null,
+        "G09": null,
+        "G10": null,
+        "G11": null,
+        "G12": null,
+        "G13": null,
+        "G14": null,
+        "G15": null,
+        "G16": null
+      },
+      "acuan": "-",
+      "status_diharapkan": "tidak_teridentifikasi",
+      "dasar": "Seluruh gejala dinyatakan belum diperiksa.",
+      "sumber": []
+    },
+    {
+      "id": 60,
+      "kategori": "tanpa bukti positif",
+      "input": {
+        "G05": null,
+        "G06": 0,
+        "G12": null,
+        "G15": 0
+      },
+      "acuan": "-",
+      "status_diharapkan": "tidak_teridentifikasi",
+      "dasar": "Masukan campuran belum diperiksa dan negatif; tanpa bukti positif.",
+      "sumber": []
+    }
+  ]
+}

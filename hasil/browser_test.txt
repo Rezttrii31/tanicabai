@@ -1,0 +1,5 @@
+STATUS: belum dapat dieksekusi (lingkungan browser).
+Chromium launcher ditemukan, tetapi binary Chromium tidak tersedia.
+Percobaan memasang browser headless Playwright melalui CDN menghasilkan HTTP 403.
+Skrip tests/cek_browser.py tersedia untuk pengujian visual ulang secara lokal.
+Pengujian HTTP Flask berhasil dan terpisah dari verifikasi browser visual.

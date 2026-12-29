@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Pustaka - TaniCabai{% endblock %}
+{% block konten %}
+<h2>Pustaka penyakit cabai</h2>
+<p>Pengetahuan berasal dari literatur. Bobot merupakan estimasi rancangan dan belum divalidasi pakar proyek.</p>
+<div class="daftar-kartu">
+{% for p in kb.penyakit %}
+<section class="kartu">
+<h3>{{ p.nama }}</h3>
+<ul>{% for g,w in p.gejala.items() %}
+<li>{{ g }} {{ kb.gejala[g] }} — bobot {{ w }} <small>({{ p.bukti_bobot[g].alasan }})</small>
+{% for s in p.bukti_bobot[g].sumber %}<a href="{{ kb.referensi[s].url }}" target="_blank" rel="noopener noreferrer">{{ s }}</a>{% endfor %}
+</li>{% endfor %}</ul>
+<details>
+<summary>Informasi penanganan setelah verifikasi</summary>
+<ol>{% for s in p.solusi %}<li>{{ s }}</li>{% endfor %}</ol>
+</details>
+</section>
+{% endfor %}
+</div>
+<h2 style="margin-top:24px">Daftar referensi</h2>
+<ul class="rincian">{% for id,ref in kb.referensi.items() %}<li><strong>{{ id }}</strong> <a href="{{ ref.url }}" target="_blank" rel="noopener noreferrer">{{ ref.judul }}</a></li>{% endfor %}</ul>
+{% endblock %}

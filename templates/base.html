@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17391f">
+<title>{% block title %}TaniCabai{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+{% set menu = [('index','Diagnosis','d'),('pustaka','Pustaka','p'),('riwayat','Riwayat','r')] %}
+<header class="bilah">
+  <div class="wadah">
+    <a class="merek" href="{{ url_for('index') }}">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 9c10-3 19 2 21 15-9-1-18-5-21-15Z" fill="#e0533d"/><path d="M9 9C8 6 9 4 12 3" stroke="#8fd16f" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      TaniCabai
+    </a>
+    <span class="motto">Diagnosis awal penyakit tanaman cabai</span>
+    <nav class="menu-atas" aria-label="Menu utama">
+      {% for ep,teks,ik in menu %}<a href="{{ url_for(ep) }}" {% if request.endpoint == ep %}aria-current="page"{% endif %}>{{ teks }}</a>{% endfor %}
+    </nav>
+  </div>
+</header>
+<main class="wadah">{% block konten %}{% endblock %}</main>
+<nav class="menu-bawah" aria-label="Menu utama">
+  {% for ep,teks,ik in menu %}<a href="{{ url_for(ep) }}" {% if request.endpoint == ep %}aria-current="page"{% endif %}>
+    {% if ik == 'd' %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg>{% elif ik == 'p' %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M8 7h7"/></svg>{% else %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{% endif %}<span>{{ teks }}</span></a>{% endfor %}
+</nav>
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>
